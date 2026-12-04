@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.titan.fitness'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.titan.fitness'
+        minSdk 26
+        targetSdk 35
+        versionCode 92
+        versionName '0.9.2'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
